@@ -11,13 +11,13 @@ Genvas is a desktop app for people who make AI images, video, voiceovers, music 
 
 ## Download
 
-Genvas 1.4.3 is available for macOS. The most recent Windows and Linux installers are from 1.4.0.
+Genvas 1.4.3 is available for macOS and Linux. The Windows installer is currently 1.4.0.
 
 - [macOS 1.4.3 installer (Apple silicon)](https://github.com/deeflect/genvas/releases/download/v1.4.3/Genvas_1.4.3_aarch64.dmg)
 - [Windows 1.4.0 installer (x64)](https://github.com/deeflect/genvas/releases/download/v1.4.0/Genvas_1.4.0_x64-setup.exe)
-- [Linux 1.4.0 installer (x64 .deb)](https://github.com/deeflect/genvas/releases/download/v1.4.0/Genvas_1.4.0_amd64.deb)
+- [Linux 1.4.3 installer (x64 .deb)](https://github.com/deeflect/genvas/releases/download/v1.4.3/Genvas_1.4.3_amd64.deb)
 
-In-app auto-updates pull signed updates from GitHub Releases.
+Check for signed updates in Genvas. On Debian or Ubuntu, you can also install or upgrade with `sudo apt install ./Genvas_1.4.3_amd64.deb` from the download directory.
 
 ## Features
 
