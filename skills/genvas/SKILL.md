@@ -2,7 +2,7 @@
 name: genvas
 description: Build, dry-run price, and execute AI image, video, voiceover, music, SFX, and 3D node graphs in the local Genvas desktop app over MCP using your own API keys. Use when generating or chaining AI media assets via Genvas.
 metadata:
-  version: 1.4.1
+  version: 1.4.3
   author: deeflect
   source: https://genvas.app
 ---

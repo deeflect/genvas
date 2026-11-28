@@ -1,6 +1,6 @@
 {
   "name": "genvas",
-  "version": "1.4.1",
+  "version": "1.4.3",
   "description": "Desktop node canvas for AI images, video, voiceovers, music, and 3D driven by coding agents over local MCP using your own API keys.",
   "author": {
     "name": "Dmitry (Dee) Kargaev",
