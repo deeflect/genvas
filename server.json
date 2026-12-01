@@ -3,7 +3,7 @@
   "name": "io.github.deeflect/genvas",
   "title": "Genvas",
   "description": "Desktop node canvas for AI image, video, audio and 3D over local MCP with BYO API keys.",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "repository": {
     "source": "github",
     "url": "https://github.com/deeflect/genvas"
@@ -12,8 +12,8 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/deeflect/genvas/releases/download/v1.4.3/genvas-1.4.3.mcpb",
-      "fileSha256": "2b1f564d013ff4f9de80209bf90957485e7c5271b9463afb77d80c63613c0bfd",
+      "identifier": "https://github.com/deeflect/genvas/releases/download/v1.4.4/genvas-1.4.4.mcpb",
+      "fileSha256": "1ddfa2fd5aed8f30be3b40c1a0a409096ef096b9d9ed51801a1bd477faf3db9c",
       "transport": {
         "type": "stdio"
       }
